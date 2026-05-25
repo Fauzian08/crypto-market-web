@@ -1,0 +1,35 @@
+/* ========================================
+   layout.css — grid, page sections
+   ======================================== */
+.page-header { margin-bottom: var(--space-lg); }
+
+.global-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.controls {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.pane { display: none; }
+.pane.active { display: block; }
+
+.info-bar {
+  color: var(--text-dim);
+  font-size: 12px;
+  padding: var(--space-sm) var(--space-md);
+  margin-top: var(--space-sm);
+}

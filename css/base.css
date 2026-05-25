@@ -1,0 +1,49 @@
+/* ========================================
+   base.css — reset + typography + tokens
+   ======================================== */
+:root {
+  /* color palette */
+  --bg: #0b0e11;
+  --surface: #181a20;
+  --surface-2: #1e2026;
+  --border: #2b3139;
+  --text: #eaecef;
+  --text-dim: #848e9c;
+  --accent: #fcd535;
+  --accent-hover: #f0b90b;
+  --pos: #0ecb81;
+  --neg: #f6465d;
+
+  /* spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+
+  /* radii */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+
+  /* font */
+  --font: -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: var(--space-lg);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+h1 { font-size: 22px; margin-bottom: var(--space-xs); }
+
+.subtitle { color: var(--text-dim); font-size: 13px; }
+
+.pos { color: var(--pos); }
+.neg { color: var(--neg); }
