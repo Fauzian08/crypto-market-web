@@ -1,0 +1,34 @@
+# Credentials & secrets
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials.json
+secrets.json
+config.local.*
+.git-credentials
+
+# API keys / tokens (filename hints)
+*token*
+*secret*
+*apikey*
+!*.example
+!*.sample
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / cache
+*.log
+node_modules/
+__pycache__/
+.cache/
+dist/
+build/
