@@ -2,8 +2,6 @@
 
 Dashboard data market crypto real-time. Static site, no build step.
 
-**Live:** https://fauzian08.github.io/crypto-market-web/
-
 ## Fitur
 
 **Spot (CoinGecko)**
